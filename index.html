@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐱 The Cat Megawiki</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for aesthetic enhancements */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb;
+            background-image: linear-gradient(135deg, #f0f4f8 0%, #e0e8f0 100%);
+        }
+        .content-block {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+        .content-block:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+
+    <!-- Header Section -->
+    <header class="text-center mb-10 p-6 bg-white rounded-2xl shadow-xl">
+        <h1 class="text-5xl sm:text-6xl font-extrabold text-indigo-700 tracking-tight mb-2">
+            <span class="text-yellow-500">🐱</span> Cat Megawiki
+        </h1>
+        <p class="text-xl text-gray-600">The Majestic Domestic Feline: Facts, History, and Care</p>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-4xl mx-auto">
+        
+        <!-- Introduction -->
+        <div id="intro" class="content-block bg-white p-6 rounded-2xl mb-8">
+            <p class="text-lg text-gray-700 leading-relaxed font-medium">
+                The **domestic cat** (*Felis catus*) is a small, typically furry, carnivorous mammal. They are often called house cats when kept as indoor pets or simply cats when there is no need to distinguish them from other felids and felines. They are valued by humans for companionship and their ability to hunt pests.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('intro')" class="flex items-center text-sm text-indigo-500 hover:text-indigo-700 font-semibold p-1 rounded-full bg-indigo-50/50 hover:bg-indigo-100 transition duration-200">
+                    <span class="mr-1">Share Link</span>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.814a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <h2 class="text-3xl font-bold text-gray-800 mb-6 mt-10">1. Biology and Anatomy</h2>
+
+        <!-- Sensory Marvels -->
+        <div id="biology_senses" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">Sensory Marvels</h3>
+            <p class="text-gray-700 leading-relaxed">
+                Cats possess exceptional sensory capabilities that make them highly efficient hunters, even in low light. Their eyes have a **tapetum lucidum**, a layer of tissue behind the retina that reflects visible light back through the retina, increasing the light available to the photoreceptors. This is why a cat's eyes often appear to glow in the dark.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('biology_senses')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+        
+        <!-- Flehmen Response -->
+        <div id="biology_flehmen" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <p class="text-gray-700 leading-relaxed">
+                Despite their reputation for being vision-dominant, a cat's sense of smell is far more potent than a human's, utilizing both their noses and a **vomeronasal organ** (or Jacobson's organ) located on the roof of their mouth. When a cat makes the "Flehmen response" (a curled lip look), it is using this secondary organ to analyze complex scents like pheromones.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('biology_flehmen')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+
+        <!-- The Purr -->
+        <div id="biology_purr" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">The Purr and Vocalization</h3>
+            <p class="text-gray-700 leading-relaxed">
+                Purring is one of the most distinctive sounds made by cats, and while it most commonly signifies contentment, it can also be used when the cat is injured, stressed, or nursing. The sound is created by rapid oscillations of the muscles in the larynx, vibrating at 25 to 150 vibrations per second.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('biology_purr')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+        
+        <!-- Vocalization -->
+        <div id="biology_vocalization" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <p class="text-gray-700 leading-relaxed">
+                Unlike many other big cat species, domestic cats are unique in their ability to purr continuously on both the inhale and the exhale. They use a wide range of vocalizations, including meowing, trilling, hissing, and growling, often fine-tuning their "meows" to manipulate their human owners, a behavior rarely used with other cats.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('biology_vocalization')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+
+        <h2 class="text-3xl font-bold text-gray-800 mb-6 mt-10">2. History and Domestication</h2>
+
+        <!-- Ancient Origins -->
+        <div id="history_origins" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">The Ancient Origins</h3>
+            <p class="text-gray-700 leading-relaxed">
+                The cat's story of domestication began approximately **9,500 years ago** in the Near East, specifically in the Fertile Crescent. This timeline is supported by archaeological evidence, including the co-burial of a human and a cat on the island of Cyprus. This coincided with the rise of agricultural settlements, where cats were naturally drawn to rodent populations thriving on stored grains.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('history_origins')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+
+        <!-- Role in Ancient Egypt -->
+        <div id="history_egypt" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">Role in Ancient Egypt</h3>
+            <p class="text-gray-700 leading-relaxed">
+                The Ancient Egyptians played a pivotal role in solidifying the cat's status. They revered cats, viewing them as protectors against snakes and pests, and often associated them with the goddess **Bastet**. Cats were commonly mummified, sometimes wearing golden jewelry, and harming a cat was considered a serious crime.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('history_egypt')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+
+        <!-- Global Spread -->
+        <div id="history_spread" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">Global Spread</h3>
+            <p class="text-gray-700 leading-relaxed">
+                From Egypt, cats were spread globally via trade routes, carried aboard ships to control rodent populations. They reached Europe and Asia, adapting to local environments and eventually developing into the diverse breeds we recognize today, though natural selection drove breed formation long before humans began controlled breeding.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('history_spread')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+
+        <h2 class="text-3xl font-bold text-gray-800 mb-6 mt-10">3. Cat Behavior and Communication</h2>
+
+        <!-- Hunting and Play -->
+        <div id="behavior_hunting" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">Hunting and Play</h3>
+            <p class="text-gray-700 leading-relaxed">
+                Cats are obligate carnivores and retain a powerful hunting instinct, regardless of how well-fed they are. Playing with string, toys, or laser pointers is not merely amusement; it is a vital outlet for this instinct, mimicking the entire **hunt-kill cycle**.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('behavior_hunting')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+
+        <!-- Body Language Table -->
+        <div id="behavior_bodylanguage" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">Common Body Language Cues</h3>
+            <div class="overflow-x-auto">
+                <table class="min-w-full divide-y divide-gray-200">
+                    <thead class="bg-gray-50">
+                        <tr>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Behavior</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Meaning</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200">
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Slow Blink</td>
+                            <td class="px-6 py-4 whitespace-normal text-sm text-gray-700">Affection, trust, the "cat kiss."</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Tail Upright</td>
+                            <td class="px-6 py-4 whitespace-normal text-sm text-gray-700">Contentment, confidence, and friendly greeting.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Kneading</td>
+                            <td class="px-6 py-4 whitespace-normal text-sm text-gray-700">Comfort, satisfaction, a throwback to nursing.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">Tail Twitching</td>
+                            <td class="px-6 py-4 whitespace-normal text-sm text-gray-700">Agitation, excitement, or predatory focus.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('behavior_bodylanguage')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+
+        <!-- Marking and Territory -->
+        <div id="behavior_marking" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">Marking and Territory</h3>
+            <p class="text-gray-700 leading-relaxed">
+                Cats are highly territorial animals, marking their area through several means, including scent glands located in their cheeks, paws, and base of the tail. They rub these glands on objects (and humans) in a process called **bunting** or head-butting, depositing pheromones to signal ownership and security.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('behavior_marking')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+
+        <h2 class="text-3xl font-bold text-gray-800 mb-6 mt-10">4. Popular Cat Breeds</h2>
+
+        <!-- The Maine Coon -->
+        <div id="breeds_mainecoon" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">The Maine Coon</h3>
+            <p class="text-gray-700 leading-relaxed">
+                Known as the "**Gentle Giant**," the **Maine Coon** is one of the largest domestic cat breeds. They are famous for their intelligence, thick shaggy coat, and bushy tail, perfectly adapted for harsh winter climates. Despite their large size, they possess a sweet, dog-like temperament.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('breeds_mainecoon')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+
+        <!-- The Siamese -->
+        <div id="breeds_siamese" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">The Siamese</h3>
+            <p class="text-gray-700 leading-relaxed">
+                Easily recognizable by their striking blue eyes and 'points' (dark coloration on the extremities like the ears, paws, and tail), the **Siamese** is one of the oldest and most vocal cat breeds. They are highly social, demanding companions, often described as having a dog-like need for attention.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('breeds_siamese')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+
+        <!-- The Scottish Fold -->
+        <div id="breeds_scottishfold" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">The Scottish Fold</h3>
+            <p class="text-gray-700 leading-relaxed">
+                The **Scottish Fold** is characterized by its dominant gene mutation that causes its ear cartilage to contain a fold, bending the ears forward and down toward the head. They are known for their quiet, laid-back nature and their unusual habit of sitting upright like an owl or a small Buddha.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('breeds_scottishfold')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+
+        <h2 class="text-3xl font-bold text-gray-800 mb-6 mt-10">5. Cat Care and Health</h2>
+
+        <!-- Dietary Needs -->
+        <div id="care_diet" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">Dietary Needs</h3>
+            <p class="text-gray-700 leading-relaxed">
+                As **obligate carnivores**, cats require a diet primarily composed of animal-based protein. Unlike humans, they cannot produce certain essential amino acids (like **taurine**) internally, which must be supplemented through meat in their diet. A taurine deficiency can lead to serious health issues, including blindness and heart failure.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('care_diet')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+
+        <!-- Essential Veterinary Care -->
+        <div id="care_vet" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">Essential Veterinary Care</h3>
+            <p class="text-gray-700 leading-relaxed">
+                Routine veterinary check-ups are crucial for long-term health. Core vaccinations typically protect against Feline Panleukopenia (distemper), Feline Viral Rhinotracheitis (herpesvirus), and Feline Calicivirus. Annual check-ups help catch conditions early, especially as cats are masters at hiding signs of pain or illness.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('care_vet')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+
+        <!-- Environmental Enrichment -->
+        <div id="care_enrichment" class="content-block bg-white p-6 rounded-2xl mb-6">
+            <h3 class="text-xl font-semibold text-gray-700 mb-2">Environmental Enrichment</h3>
+            <p class="text-gray-700 leading-relaxed">
+                Since many domestic cats live entirely indoors, providing environmental enrichment is essential to prevent boredom and behavioral problems. This includes vertical space (cat trees, shelves), scratching posts (both vertical and horizontal), and rotating toys that encourage their natural hunting instincts.
+            </p>
+            <div class="mt-4 flex justify-end">
+                <button onclick="copyShareLink('care_enrichment')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+        
+        <!-- Image Placeholder -->
+        <div id="final_image" class="content-block bg-white p-6 rounded-2xl mb-12 flex justify-center items-center h-64">
+             <img src="https://placehold.co/600x400/87CEEB/000000?text=Majestic+Feline" 
+                  alt="A placeholder image of a charismatic cat looking directly at the camera" 
+                  onerror="this.onerror=null;this.src='https://placehold.co/600x400/FACC15/000000?text=Cat+Image+Missing';"
+                  class="rounded-xl shadow-lg w-full max-w-md h-auto object-cover"/>
+            <div class="absolute bottom-4 right-4 mt-4 flex justify-end">
+                <button onclick="copyShareLink('final_image')" class="text-indigo-500 hover:text-indigo-700 p-1">🔗</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Success Message Container (Hidden by default) -->
+    <div id="copyMessage" class="fixed bottom-5 right-5 z-50 p-3 bg-green-500 text-white rounded-lg shadow-xl opacity-0 transition-opacity duration-300 pointer-events-none">
+        Link copied to clipboard!
+    </div>
+
+    <!-- JavaScript for Copy Functionality -->
+    <script>
+        /**
+         * Copies the shareable URL for a given paragraph ID to the clipboard.
+         * @param {string} paragraphId - The unique ID of the section to link to.
+         */
+        function copyShareLink(paragraphId) {
+            // Construct the full URL, using the current location and appending the paragraph ID
+            const shareUrl = window.location.origin + window.location.pathname + `?paragraphid=${paragraphId}`;
+            
+            // Use document.execCommand('copy') as navigator.clipboard.writeText() is often restricted in iFrames
+            const tempInput = document.createElement('input');
+            tempInput.value = shareUrl;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            
+            try {
+                const successful = document.execCommand('copy');
+                if (successful) {
+                    showCopyMessage();
+                } else {
+                    console.error('Failed to copy text using execCommand');
+                }
+            } catch (err) {
+                console.error('Error in copying command:', err);
+                // Fallback attempt (might still fail)
+                navigator.clipboard.writeText(shareUrl).then(showCopyMessage).catch(e => {
+                     console.error("Fallback clipboard write failed:", e);
+                });
+            } finally {
+                document.body.removeChild(tempInput);
+            }
+        }
+
+        /**
+         * Displays a temporary success message after copying the link.
+         */
+        function showCopyMessage() {
+            const message = document.getElementById('copyMessage');
+            message.classList.remove('opacity-0');
+            message.classList.add('opacity-100');
+
+            setTimeout(() => {
+                message.classList.remove('opacity-100');
+                message.classList.add('opacity-0');
+            }, 2000); // Hide after 2 seconds
+        }
+
+        // Optional: Scroll to the paragraph if a ?paragraphid is present in the URL on load
+        window.onload = function() {
+            const params = new URLSearchParams(window.location.search);
+            const idToScrollTo = params.get('paragraphid');
+
+            if (idToScrollTo) {
+                const targetElement = document.getElementById(idToScrollTo);
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    // Optional: Briefly highlight the element to show it was linked to
+                    targetElement.classList.add('bg-yellow-100', 'ring-4', 'ring-yellow-400');
+                    setTimeout(() => {
+                        targetElement.classList.remove('bg-yellow-100', 'ring-4', 'ring-yellow-400');
+                    }, 3000);
+                }
+            }
+        };
+    </script>
+
+</body>
+</html>
+
